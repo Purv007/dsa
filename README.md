@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0610-triangle-judgement](https://github.com/Purv007/dsa/tree/master/0610-triangle-judgement) |
 | [1070-product-sales-analysis-iii](https://github.com/Purv007/dsa/tree/master/1070-product-sales-analysis-iii) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Purv007/dsa/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Purv007/dsa/tree/master/1757-recyclable-and-low-fat-products) |
