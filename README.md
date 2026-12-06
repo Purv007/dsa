@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1164-product-price-at-a-given-date](https://github.com/Purv007/dsa/tree/master/1164-product-price-at-a-given-date) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Purv007/dsa/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Purv007/dsa/tree/master/1757-recyclable-and-low-fat-products) |
+| [1907-count-salary-categories](https://github.com/Purv007/dsa/tree/master/1907-count-salary-categories) |
 | [1934-confirmation-rate](https://github.com/Purv007/dsa/tree/master/1934-confirmation-rate) |
 ## Knapsack Problem
 |  |
